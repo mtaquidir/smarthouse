@@ -1,0 +1,5 @@
+.env
+.cursor/mcp.json
+*.pem
+*credentials*.json
+service-account*.json
