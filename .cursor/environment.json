@@ -1,0 +1,4 @@
+{
+  "name": "smarthouse",
+  "install": "bash .cursor/install.sh"
+}

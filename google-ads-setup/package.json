@@ -1,0 +1,8 @@
+{
+  "name": "smarthouse-google-ads-setup",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "google-ads-api": "^21.0.1"
+  }
+}

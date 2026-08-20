@@ -1,0 +1,128 @@
+{
+  "business": "Smart House",
+  "website": "https://smarthouse.co.mz",
+  "whatsapp": "+258849877899",
+  "market": {
+    "geo": "Maputo, Mozambique",
+    "language": "pt",
+    "currency_note": "Use the currency already set on the Google Ads account"
+  },
+  "campaign": {
+    "name": "SH | Search | Reparacao Maputo",
+    "channel": "SEARCH",
+    "bidding": "MAXIMIZE_CLICKS",
+    "default_daily_budget": null,
+    "status_default": "PAUSED",
+    "networks": {
+      "search": true,
+      "search_partners": false,
+      "display_expand": false
+    }
+  },
+  "ad_groups": [
+    {
+      "name": "iPhone ecrã / bateria",
+      "final_url": "https://smarthouse.co.mz/",
+      "keywords": [
+        { "text": "reparar iphone maputo", "match": "PHRASE" },
+        { "text": "trocar ecra iphone maputo", "match": "PHRASE" },
+        { "text": "troca de tela iphone maputo", "match": "PHRASE" },
+        { "text": "bateria iphone maputo", "match": "PHRASE" },
+        { "text": "conserto iphone maputo", "match": "PHRASE" },
+        { "text": "reparação iphone maputo", "match": "PHRASE" }
+      ],
+      "rsa": {
+        "headlines": [
+          "Reparação iPhone em Maputo",
+          "Troca de Ecrã iPhone",
+          "Diagnóstico Inicial Grátis",
+          "Garantia 90 Dias",
+          "Maputo Shopping Loja 308",
+          "Muitas Reparações no Dia",
+          "Smart House Maputo",
+          "Peças com Origem Declarada",
+          "WhatsApp +258 84 987 7899",
+          "Orçamento Rápido no WhatsApp",
+          "Centro de Reparação Maputo",
+          "iPhone · Samsung · MacBook"
+        ],
+        "descriptions": [
+          "Reparação de iPhone no Maputo Shopping. Diagnóstico inicial gratuito e garantia 90 dias.",
+          "Ecrã, bateria e mais. Fala connosco no WhatsApp e traz o aparelho à Loja 308.",
+          "Técnicos experientes em Maputo. Orçamento claro antes de avançar."
+        ]
+      }
+    },
+    {
+      "name": "Samsung / Android",
+      "final_url": "https://smarthouse.co.mz/",
+      "keywords": [
+        { "text": "reparar samsung maputo", "match": "PHRASE" },
+        { "text": "trocar ecra samsung maputo", "match": "PHRASE" },
+        { "text": "reparação telemóvel maputo", "match": "PHRASE" },
+        { "text": "conserto telemovel maputo", "match": "PHRASE" },
+        { "text": "reparar xiaomi maputo", "match": "PHRASE" }
+      ],
+      "rsa": {
+        "headlines": [
+          "Reparação Samsung Maputo",
+          "Troca de Ecrã Samsung",
+          "Telemóvel Estragado? Maputo",
+          "Diagnóstico Inicial Grátis",
+          "Garantia 90 Dias",
+          "Smart House Maputo Shopping",
+          "Xiaomi · Huawei · Oppo",
+          "WhatsApp Rápido",
+          "Loja 308 · 3º Andar",
+          "Peças OEM / Originais",
+          "Orçamento sem Surpresas",
+          "Desde 2019 em Maputo"
+        ],
+        "descriptions": [
+          "Samsung, Xiaomi e Android em Maputo. Diagnóstico inicial gratuito na Smart House.",
+          "Maputo Shopping Centre, Loja 308. Garante 90 dias na peça e no trabalho.",
+          "Fala no WhatsApp +258 84 987 7899 e agenda a reparação."
+        ]
+      }
+    },
+    {
+      "name": "MacBook / PC",
+      "final_url": "https://smarthouse.co.mz/",
+      "keywords": [
+        { "text": "reparar macbook maputo", "match": "PHRASE" },
+        { "text": "reparação computador maputo", "match": "PHRASE" },
+        { "text": "assistencia tecnica maputo", "match": "PHRASE" },
+        { "text": "formatar computador maputo", "match": "PHRASE" }
+      ],
+      "rsa": {
+        "headlines": [
+          "Reparação MacBook Maputo",
+          "Assistência Técnica Maputo",
+          "PC e Portátil em Maputo",
+          "Diagnóstico Inicial Grátis",
+          "Smart House Maputo",
+          "Garantia 90 Dias",
+          "Maputo Shopping Loja 308",
+          "Microsoldadura & Placas",
+          "WhatsApp +258 84 987 7899",
+          "Orçamento Escrito",
+          "Técnicos Experientes",
+          "Leva Hoje se For Simples"
+        ],
+        "descriptions": [
+          "MacBook e PCs no Maputo Shopping. Diagnóstico claro e garantia 90 dias.",
+          "Smart House — assistência técnica com actualizações por WhatsApp.",
+          "Morada: Maputo Shopping Centre, Loja 308. Fala connosco agora."
+        ]
+      }
+    }
+  ],
+  "negative_keywords": [
+    "emprego",
+    "vaga",
+    "curso",
+    "grátis pdf",
+    "manual",
+    "usado barato importação"
+  ]
+}
