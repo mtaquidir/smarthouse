@@ -1,0 +1,18 @@
+{
+  "name": "ops-sla-agent",
+  "version": "1.0.0",
+  "description": "Agente sénior de gestão de SLAs de reparações para o grupo de operações Smart House",
+  "type": "module",
+  "bin": {
+    "ops-sla": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "server": "node src/server.js",
+    "test": "node --test test/*.test.js",
+    "demo": "node src/cli.js demo"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
