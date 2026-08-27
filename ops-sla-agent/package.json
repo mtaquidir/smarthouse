@@ -1,0 +1,25 @@
+{
+  "name": "ops-sla-agent",
+  "version": "1.1.0",
+  "description": "Agente sénior de SLAs de reparações + ponte WhatsApp (Evolution/Baileys/Ollama)",
+  "type": "module",
+  "bin": {
+    "ops-sla": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "demo": "node src/cli.js demo",
+    "server": "node src/server.js",
+    "bridge": "node src/bridge/server.js",
+    "bridge:paste": "node src/bridge/local-paste.js",
+    "bridge:baileys": "node src/bridge/baileys.js",
+    "test": "node --test test/*.test.js"
+  },
+  "optionalDependencies": {
+    "@whiskeysockets/baileys": "^6.7.16",
+    "pino": "^9.6.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
