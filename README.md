@@ -1,15 +1,18 @@
 # smarthouse
 
-## Agente + ponte WhatsApp (ops SLA)
+## Ponte multi-agente (Cursor + Codex + Ollama + VS Code)
 
 ```bash
-cd ops-sla-agent
-cp .env.example .env
-npm test
-npm run bridge          # webhook Evolution + /simulate
-npm run bridge:paste    # cola msgs no terminal (VS Code)
+# 1) Hub de coordenação
+cd agent-hub && npm start          # :8788
+cd agent-hub && npm run smoke      # handoff → Codex
+
+# 2) Agente ops + WhatsApp (dry-run)
+cd ops-sla-agent && npm test && npm run bridge
 ```
 
-`DRY_RUN=true` por defeito — zero envios reais. Ollama local opcional (`ALLOW_OLLAMA=true`).
+- **Cursor / Codex**: leiam [`AGENTS.md`](AGENTS.md) e [`CODEX.md`](CODEX.md)
+- **VS Code**: `Terminal → Run Task` (Hub / Ollama / Ops bridge)
+- **Tokens**: rules-first + Ollama local = $0 cloud
 
-Ver [ops-sla-agent/README.md](ops-sla-agent/README.md).
+Detalhes: [agent-hub/README.md](agent-hub/README.md) · [ops-sla-agent/README.md](ops-sla-agent/README.md)

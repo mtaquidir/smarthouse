@@ -13,7 +13,19 @@ resposta
     ↓ dry-run: só log | live: Evolution/Baileys envia
 ```
 
+## 0) Hub Cursor ↔ Codex (recomendado)
+
+No VS Code, corre a task **Hub: start** ou:
+
+```bash
+cd agent-hub && npm start && npm run smoke
+```
+
+O Cursor deixa tarefas no mailbox; o Codex (local) faz claim/done.
+Ver [`../AGENTS.md`](../AGENTS.md) e [`../CODEX.md`](../CODEX.md).
+
 ## 1) Teste sem WhatsApp ($0)
+
 
 ```bash
 cd ops-sla-agent

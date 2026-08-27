@@ -1,0 +1,57 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Hub: start (Cursor↔Codex↔Ollama)",
+      "type": "shell",
+      "command": "node src/hub-server.js",
+      "options": { "cwd": "${workspaceFolder}/agent-hub" },
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    },
+    {
+      "label": "Hub: smoke",
+      "type": "shell",
+      "command": "node src/smoke.js",
+      "options": { "cwd": "${workspaceFolder}/agent-hub" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Hub: mailbox list open",
+      "type": "shell",
+      "command": "node src/mail-cli.js list open",
+      "options": { "cwd": "${workspaceFolder}/agent-hub" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Ollama: health",
+      "type": "shell",
+      "command": "curl -s http://127.0.0.1:11434/api/tags || echo 'Ollama offline — corre: ollama serve'",
+      "problemMatcher": []
+    },
+    {
+      "label": "Ops bridge: dry-run server",
+      "type": "shell",
+      "command": "node src/bridge/server.js",
+      "options": { "cwd": "${workspaceFolder}/ops-sla-agent" },
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    },
+    {
+      "label": "Ops bridge: paste mode",
+      "type": "shell",
+      "command": "node src/bridge/local-paste.js",
+      "options": { "cwd": "${workspaceFolder}/ops-sla-agent" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Ops: tests",
+      "type": "shell",
+      "command": "node --test test/*.test.js",
+      "options": { "cwd": "${workspaceFolder}/ops-sla-agent" },
+      "problemMatcher": []
+    }
+  ]
+}

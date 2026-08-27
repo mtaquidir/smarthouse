@@ -1,0 +1,16 @@
+{
+  "name": "agent-hub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ponte local Cursor ↔ Codex ↔ VS Code ↔ Ollama (+ ops-sla)",
+  "scripts": {
+    "start": "node src/hub-server.js",
+    "mail": "node src/mail-cli.js",
+    "test": "node --test test/*.test.js",
+    "smoke": "node src/smoke.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

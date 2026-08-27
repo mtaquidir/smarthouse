@@ -1,0 +1,7 @@
+{
+  // Codex / Cursor no VS Code: usem o hub local e Ollama para poupar tokens.
+  "terminal.integrated.cwd": "${workspaceFolder}",
+  "files.exclude": {
+    "**/data/baileys-auth": true
+  }
+}
